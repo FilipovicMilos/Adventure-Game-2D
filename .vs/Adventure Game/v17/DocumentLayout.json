@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Milo\u0161\\Adventure Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|c:\\users\\milo\u0161\\adventure game\\assets\\_2dadventuregame\\scripts\\enemyscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|solutionrelative:assets\\_2dadventuregame\\scripts\\enemyscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|c:\\users\\milo\u0161\\adventure game\\assets\\_2dadventuregame\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|solutionrelative:assets\\_2dadventuregame\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|c:\\users\\milo\u0161\\adventure game\\assets\\_2dadventuregame\\scripts\\damagespikes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|solutionrelative:assets\\_2dadventuregame\\scripts\\damagespikes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|C:\\Users\\Milo\u0161\\Adventure Game\\assets\\_2dadventuregame\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|solutionrelative:assets\\_2dadventuregame\\scripts\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|c:\\users\\milo\u0161\\adventure game\\assets\\_2dadventuregame\\scripts\\projectilescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|solutionrelative:assets\\_2dadventuregame\\scripts\\projectilescript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|c:\\users\\milo\u0161\\adventure game\\assets\\_2dadventuregame\\scripts\\healthcollectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|solutionrelative:assets\\_2dadventuregame\\scripts\\healthcollectible.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|c:\\users\\milo\u0161\\adventure game\\assets\\_2dadventuregame\\scripts\\healingzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25025FB2-43B4-FCC5-B797-0CD67D670997}|Assembly-CSharp.csproj|solutionrelative:assets\\_2dadventuregame\\scripts\\healingzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProjectileScript.cs",
+              "DocumentMoniker": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\ProjectileScript.cs",
+              "RelativeDocumentMoniker": "Assets\\_2DAdventureGame\\Scripts\\ProjectileScript.cs",
+              "ToolTip": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\ProjectileScript.cs",
+              "RelativeToolTip": "Assets\\_2DAdventureGame\\Scripts\\ProjectileScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:55:53.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HealingZone.cs",
+              "DocumentMoniker": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\HealingZone.cs",
+              "RelativeDocumentMoniker": "Assets\\_2DAdventureGame\\Scripts\\HealingZone.cs",
+              "ToolTip": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\HealingZone.cs",
+              "RelativeToolTip": "Assets\\_2DAdventureGame\\Scripts\\HealingZone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:52:18.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HealthCollectible.cs",
+              "DocumentMoniker": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\HealthCollectible.cs",
+              "RelativeDocumentMoniker": "Assets\\_2DAdventureGame\\Scripts\\HealthCollectible.cs",
+              "ToolTip": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\HealthCollectible.cs",
+              "RelativeToolTip": "Assets\\_2DAdventureGame\\Scripts\\HealthCollectible.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:37:48.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DamageSpikes.cs",
+              "DocumentMoniker": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\DamageSpikes.cs",
+              "RelativeDocumentMoniker": "Assets\\_2DAdventureGame\\Scripts\\DamageSpikes.cs",
+              "ToolTip": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\DamageSpikes.cs",
+              "RelativeToolTip": "Assets\\_2DAdventureGame\\Scripts\\DamageSpikes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T10:37:34.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnemyScript.cs",
+              "DocumentMoniker": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\EnemyScript.cs",
+              "RelativeDocumentMoniker": "Assets\\_2DAdventureGame\\Scripts\\EnemyScript.cs",
+              "ToolTip": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\EnemyScript.cs",
+              "RelativeToolTip": "Assets\\_2DAdventureGame\\Scripts\\EnemyScript.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwGMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T09:11:16.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\_2DAdventureGame\\Scripts\\GameManager.cs",
+              "ToolTip": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\_2DAdventureGame\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwBAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T10:45:25.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\_2DAdventureGame\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\Milo\u0161\\Adventure Game\\Assets\\_2DAdventureGame\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\_2DAdventureGame\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAwwL8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:18:47.594Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
